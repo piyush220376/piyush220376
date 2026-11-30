@@ -1,17 +1,17 @@
 {
   "username": "piyush220376",
-  "generated_at": "2026-11-29T15:31:10Z",
+  "generated_at": "2026-11-30T19:09:12Z",
   "range": {
     "start": "2025-11-30",
-    "end": "2026-11-29"
+    "end": "2026-11-30"
   },
-  "total_contributions": 435,
-  "active_days": 162,
+  "total_contributions": 436,
+  "active_days": 163,
   "avg_per_active_day": 2.7,
   "current_streak": {
-    "length": 23,
+    "length": 24,
     "start": "2026-11-06",
-    "end": "2026-11-28"
+    "end": "2026-11-29"
   },
   "longest_streak": {
     "length": 109,
@@ -73,7 +73,7 @@
     },
     {
       "month": "2026-11",
-      "total": 27
+      "total": 28
     }
   ],
   "days": [
@@ -1535,6 +1535,10 @@
     },
     {
       "date": "2026-11-29",
+      "count": 1
+    },
+    {
+      "date": "2026-11-30",
       "count": 0
     }
   ]
